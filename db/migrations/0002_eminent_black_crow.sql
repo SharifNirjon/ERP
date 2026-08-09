@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX "entity_field_entity_key_active_idx" ON "entity_field" USING btree ("entity_id","key") WHERE "entity_field"."deleted_at" IS NULL;
